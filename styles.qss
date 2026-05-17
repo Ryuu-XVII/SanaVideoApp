@@ -1,0 +1,137 @@
+/* Dark, modern style for PyQt6 */
+QWidget {
+    background-color: #121212;
+    color: #e0e0e0;
+    font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+    font-size: 14px;
+}
+
+QPushButton {
+    background-color: #bb86fc;
+    color: #121212;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+QPushButton:hover {
+    background-color: #d0a8fd;
+}
+
+QPushButton:pressed {
+    background-color: #9e67e3;
+}
+
+QPushButton:disabled {
+    background-color: #333333;
+    color: #777777;
+}
+
+QProgressBar {
+    border: 2px solid #333333;
+    border-radius: 8px;
+    text-align: center;
+    color: #ffffff;
+    font-weight: bold;
+    background-color: #1e1e1e;
+}
+
+QProgressBar::chunk {
+    background-color: qlineargradient(x1: 0, y1: 0.5, x2: 1, y2: 0.5, stop: 0 #03dac6, stop: 1 #018786);
+    border-radius: 6px;
+}
+
+QSlider::groove:horizontal {
+    border: 1px solid #333333;
+    height: 8px;
+    background: #1e1e1e;
+    border-radius: 4px;
+}
+
+QSlider::handle:horizontal {
+    background: #bb86fc;
+    border: 1px solid #bb86fc;
+    width: 18px;
+    margin: -5px 0;
+    border-radius: 9px;
+}
+
+QSlider::handle:horizontal:hover {
+    background: #d0a8fd;
+}
+
+QLabel {
+    font-size: 14px;
+}
+
+QLabel#titleLabel {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+QLabel#subtitleLabel {
+    font-size: 14px;
+    color: #888888;
+    margin-bottom: 20px;
+}
+
+QComboBox {
+    background-color: #1e1e1e;
+    border: 1px solid #333333;
+    border-radius: 6px;
+    padding: 5px 10px;
+    color: #e0e0e0;
+}
+
+QComboBox::drop-down {
+    border: none;
+}
+
+QGroupBox {
+    border: 1px solid #333333;
+    border-radius: 8px;
+    margin-top: 15px;
+    padding-top: 20px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    padding: 0 5px;
+    color: #bb86fc;
+    font-weight: bold;
+    top: -10px;
+    left: 10px;
+}
+
+QTextEdit, QLineEdit {
+    background-color: #1e1e1e;
+    border: 1px solid #333333;
+    border-radius: 6px;
+    padding: 8px;
+    color: #e0e0e0;
+}
+
+QTextEdit:focus, QLineEdit:focus {
+    border: 1px solid #bb86fc;
+}
+
+/* Fancy frame for video preview */
+QFrame#videoFrame {
+    background-color: #050505;
+    border: 2px dashed #333333;
+    border-radius: 12px;
+}
+
+QFrame#videoFrame:hover {
+    border: 2px dashed #bb86fc;
+}
+
+QScrollArea {
+    border: none;
+    background-color: transparent;
+}

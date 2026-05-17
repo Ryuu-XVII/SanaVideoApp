@@ -1,0 +1,12 @@
+models/
+*.mp4
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+*.pyo
+*.pyd
+.project
+.pydevproject

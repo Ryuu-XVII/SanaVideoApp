@@ -1,0 +1,8 @@
+PyQt6>=6.5.0
+huggingface_hub>=0.22.0
+torch>=2.2.0
+diffusers>=0.27.0
+transformers>=4.40.0
+accelerate>=0.29.0
+tqdm>=4.66.0
+qasync>=0.27.0
